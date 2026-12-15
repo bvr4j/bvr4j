@@ -1,7 +1,7 @@
 
 <div align="center">
 
- # BVR4J
+ # BVR4J aka TANISH PANWAR
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00D2FF&center=true&vCenter=true&width=700&height=60&lines=AI%2FML+Student+%7C+Product+Builder+%7C+Founder;Building+Behaviour-Driven+Systems;Financial+Simulation+%7C+AI-Driven+Products;Scalable+Web+Platforms+%7C+Conversion-First+UI)](https://git.io/typing-svg)
 
@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/tanish--panwar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanish-panwar-706734381)
 [![Instagram](https://img.shields.io/badge/@_saini.tanish-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_saini.tanish/)
 [![GitHub](https://img.shields.io/badge/bvr4j-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bvr4j)
-[![Portfolio](https://img.shields.io/badge/NOX_Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://buildwithnox.framer.website/)
+[![Portfolio](https://img.shields.io/badge/BUILD WITH NOX-000000?style=flat-square&logo=vercel&logoColor=white)](https://build-with-nox.vercel.app/)
 
 </div>
 
