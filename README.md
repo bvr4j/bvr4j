@@ -28,7 +28,7 @@ Focused on:
 
 ---
 
-## Founder — NOX
+## Founder — BUILD WITH NOX
 
 NOX is my independent web development initiative.
 
@@ -38,7 +38,7 @@ I build:
 - Portfolio systems
 - Conversion-focused UI platforms
 
-🌐 https://buildwithnox.framer.website/
+🌐 (https://build-with-nox.vercel.app/)
 
 ---
 
