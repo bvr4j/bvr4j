@@ -1,49 +1,57 @@
+ <div align="center">
 
-<div align="center">
+# BVR4J — TANISH PANWAR
 
- # BVR4J aka TANISH PANWAR
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00D2FF&center=true&vCenter=true&width=700&height=60&lines=AI%2FML+Student+%7C+Builder+%7C+Founder;Building+AI-Driven+Products;Exploring+Financial+Simulation+Systems;Engineering+Digital+Experiences)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00D2FF&center=true&vCenter=true&width=700&height=60&lines=AI%2FML+Student+%7C+Product+Builder+%7C+Founder;Building+Behaviour-Driven+Systems;Financial+Simulation+%7C+AI-Driven+Products;Scalable+Web+Platforms+%7C+Conversion-First+UI)](https://git.io/typing-svg)
+<br/>
 
-&nbsp;
-
-[![LinkedIn](https://img.shields.io/badge/tanish--panwar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanish-panwar-706734381)
-[![Instagram](https://img.shields.io/badge/@_saini.tanish-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_saini.tanish/)
-[![GitHub](https://img.shields.io/badge/bvr4j-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bvr4j)
-[![Portfolio](https://img.shields.io/badge/BUILD WITH NOX-000000?style=flat-square&logo=vercel&logoColor=white)](https://build-with-nox.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanish-panwar-706734381)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_saini.tanish/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bvr4j)
+[![NOX](https://img.shields.io/badge/BUILD_WITH_NOX-000000?style=flat-square&logo=vercel&logoColor=white)](https://build-with-nox.vercel.app/)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-Computer Science student specializing in Artificial Intelligence & Machine Learning.
+I'm a Computer Science student specializing in **Artificial Intelligence & Machine Learning**, interested in building products that combine engineering, intelligent systems, and practical problem-solving.
 
-Focused on:
-- Financial simulation systems
-- AI-driven product development
-- Scalable web platforms
-- Behaviour-first digital design
+My interests currently revolve around:
+
+- **AI & Intelligent Systems** — LLMs, applied machine learning, and AI-driven products.
+- **Financial Systems** — Simulation, behavioural patterns, and decision-making models.
+- **Product Engineering** — Scalable web applications and backend systems.
+- **Digital Experiences** — Interface design, user behaviour, and conversion-focused development.
+
+I prefer understanding how systems work beneath the surface rather than just building around abstractions.
 
 ---
 
 ## Founder — BUILD WITH NOX
 
-NOX is my independent web development initiative.
+<div align="center">
 
-I build:
+### BUILD WITH NOX
+*Independent Web Development Initiative*
+
+</div>
+
+Building digital experiences for businesses and individuals, with an emphasis on functionality, aesthetics, and user experience.
+
+**What I work on:**
 - Business websites
 - Landing pages
-- Portfolio systems
-- Conversion-focused UI platforms
+- Personal portfolios
+- Custom web platforms
+- Conversion-focused interfaces
 
-🌐 (https://build-with-nox.vercel.app/)
+[Explore BUILD WITH NOX →](https://build-with-nox.vercel.app/)
 
 ---
 
-<div align="center">
-  
 ## Tech Stack
 
 **Languages**
@@ -53,7 +61,7 @@ I build:
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Web**
+**Frontend Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -61,9 +69,8 @@ I build:
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
-**AI / ML**
+**AI / Machine Learning**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -75,16 +82,15 @@ I build:
 ![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-</div>
-  
 ---
+
+## GitHub Activity
 
 <div align="center">
 
-## Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bvr4j&show_icons=true&theme=github_dark&hide_border=true&title_color=00d2ff&icon_color=00d2ff&include_all_commits=true&count_private=true)
 
-![Tanish's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bvr4j&show_icons=true&theme=github_dark&hide_border=true&title_color=00d2ff&icon_color=00d2ff&include_all_commits=true&count_private=true&cache_seconds=1800)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bvr4j&layout=compact&theme=github_dark&hide_border=true&title_color=00d2ff&cache_seconds=1800)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bvr4j&layout=compact&theme=github_dark&hide_border=true&title_color=00d2ff)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=bvr4j&theme=dark&hide_border=true&ring=00d2ff&fire=00d2ff&currStreakLabel=00d2ff&sideLabels=00d2ff&dates=888888)](https://git.io/streak-stats)
 
@@ -94,8 +100,18 @@ I build:
 
 ---
 
-> "I don't just build products — I build systems that change how people think about their money, their decisions, their future."
+<div align="center">
 
----
+> "I don't just build products. I build systems that change how people think about their money, their decisions, and their future."
 
-Note: On a break, figuring shit out and learning new things without necessarily making any new projects, the github might stay dead for some time now.
+<br/>
+
+### CURRENTLY IN EXPLORATION MODE
+
+Not every phase needs to produce another repository.
+
+Taking a step back from actively shipping projects to learn, experiment, explore new directions, and rethink what I want to build next.
+
+**Less shipping. More learning.**
+
+</div>
